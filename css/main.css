@@ -1,0 +1,349 @@
+@font-face {
+  font-display: swap;
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/raleway-v37-latin-regular.woff2") format("woff2");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/raleway-v37-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Bitter";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/bitter-v40-latin-regular.woff2") format("woff2");
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Bitter", serif;
+}
+
+.container {
+  width: 1150px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-header {
+  padding: 15px 0;
+  box-shadow: 0px 1px 8px 0px rgba(83, 109, 122, 0.2901960784);
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0px;
+}
+
+.header__left-part {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 30px;
+}
+
+.header__logo-link {
+  display: inline-block;
+}
+
+.navbar__list {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 41px;
+}
+
+.navbar__link,
+.header__sign {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 12px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  color: #1D2F38;
+  margin-bottom: 0px;
+  transition: all 0.4s;
+}
+.navbar__link:hover,
+.header__sign:hover {
+  color: #17A550;
+}
+
+.header__sign {
+  background-color: transparent;
+  border: none;
+  font-family: "Raleway", sans-serif;
+}
+
+.hero-section {
+  padding: 60px 0 80px;
+}
+
+.hero {
+  padding: 50px;
+  background-color: #e3ebf1;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0px;
+}
+
+.hero__content-wrapper {
+  width: 500px;
+}
+
+.hero__caption {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: 0%;
+  color: #17A550;
+  margin-bottom: 8px;
+  transition: all 0.4s;
+}
+
+.hero__title {
+  font-weight: 400;
+  font-size: 47px;
+  line-height: 52px;
+  letter-spacing: 0%;
+  color: #1D2F38;
+  margin-bottom: 22px;
+  transition: all 0.4s;
+}
+
+.hero__text {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #333333;
+  margin-bottom: 25px;
+  transition: all 0.4s;
+}
+
+.hero__text--bold {
+  font-weight: bold;
+}
+
+.hero__btn {
+  padding: 15px;
+  background-color: #17A550;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  color: white;
+  margin-bottom: 0px;
+  transition: all 0.4s;
+  border: 1px solid transparent;
+}
+.hero__btn:hover {
+  background-color: transparent;
+  color: #333333;
+  border-color: #333333;
+}
+
+.blog-title {
+  font-weight: 400;
+  font-size: 47px;
+  line-height: 52px;
+  letter-spacing: 0%;
+  color: #1D2F38;
+  margin-bottom: 33px;
+  transition: all 0.4s;
+}
+
+.blog__left-part {
+  width: 555px;
+  height: 496px;
+}
+
+.blog-content-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0px;
+  width: 1150px;
+  height: 551px;
+}
+
+.blog__left-part--title {
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 35px;
+  letter-spacing: 0%;
+  color: #1D2F38;
+  margin-bottom: 13px;
+  transition: all 0.4s;
+}
+
+.blog__left-part--text {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  color: #1D2F38;
+  margin-bottom: 13px;
+  transition: all 0.4s;
+}
+
+.blog__right-part {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 15px;
+  width: 555px;
+  height: 490px;
+}
+
+.blog__right-part--list {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 15px;
+  margin-bottom: 20.3px;
+}
+
+.blog__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 0px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  color: #1D2F38;
+  margin-bottom: 100px;
+  transition: all 0.4s;
+}
+
+.setting-section {
+  margin-bottom: 100px;
+}
+
+.setting-content-wrapper {
+  background-image: url("/image/setting-bg.svg");
+  background-repeat: no-repeat;
+  padding: 30px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0px;
+}
+
+.setting__left-part {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 12px;
+}
+.setting__left-part--title {
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  color: #1D2F38;
+  margin-bottom: 0px;
+  transition: all 0.4s;
+}
+
+.hero__btn {
+  padding: 15px;
+  background-color: #17A550;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  color: white;
+  margin-bottom: 0px;
+  transition: all 0.4s;
+  border: 1px solid transparent;
+  border-color: #17A550;
+}
+.hero__btn:hover {
+  background-color: transparent;
+  color: #333333;
+  border-color: #333333;
+}
+
+.card-content-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.cards {
+  width: 357px;
+  height: 371px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  background-color: #E3EBF1;
+}
+
+.cards-text {
+  width: 356px;
+  height: 171px;
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  padding: 23px 35px;
+}
+
+.card-title {
+  margin-bottom: 33px;
+}
+
+.cards-title {
+  margin-bottom: 13px;
+  font-family: Bitter;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 35px;
+}
+
+.cards-texts {
+  font-family: Raleway;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0%;
+}/*# sourceMappingURL=main.css.map */

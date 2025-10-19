@@ -1,0 +1,38 @@
+.site-header {
+  padding: 15px 0;
+  box-shadow: 0px 1px 8px 0px #536d7a4a;
+  border-bottom: 1px solid #d8d8d8;
+}
+.header {
+  @include Display($items: center, $justify: space-between, $gap: 0px);
+}
+.header__left-part {
+  @include Display($items: center, $justify: start, $gap: 30px);
+}
+.header__logo-link {
+  display: inline-block;
+}
+.navbar__list {
+  @include Display($items: center, $justify: start, $gap: 41px);
+}
+.navbar__link,
+.header__sign {
+  @include Display($items: center, $justify: start, $gap: 12px);
+  @include TextStyle(
+    $FW: 400,
+    $FS: 14px,
+    $LH: 20px,
+    $LS: 0%,
+    $Clr: $clr-navlink,
+    $MB: 0px
+  );
+
+  &:hover {
+    color: $clr-green;
+  }
+}
+.header__sign {
+  background-color: transparent;
+  border: none;
+  font-family: "Raleway", sans-serif;
+}

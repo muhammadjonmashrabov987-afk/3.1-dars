@@ -1,0 +1,49 @@
+.hero-section {
+  padding: 60px 0 80px;
+}
+
+.hero {
+  padding: 50px;
+  background-color: #e3ebf1;
+  border-radius: 10px;
+  @include Display($items: center, $justify: space-between, $gap: 0px);
+}
+.hero__content-wrapper {
+  width: 500px;
+}
+.hero__caption {
+  @include TextStyle(
+    $FW: 400,
+    $FS: 18px,
+    $LH: 25px,
+    $LS: 0%,
+    $Clr: $clr-green,
+    $MB: 8px
+  );
+}
+.hero__title {
+  @include TextStyle(
+    $FW: 400,
+    $FS: 47px,
+    $LH: 52px,
+    $LS: 0%,
+    $Clr: $clr-navlink,
+    $MB: 22px
+  );
+}
+.hero__text {
+  @include TextStyle(
+    $FW: 400,
+    $FS: 18px,
+    $LH: 24px,
+    $LS: 0%,
+    $Clr: $clr-text,
+    $MB: 25px
+  );
+}
+.hero__text--bold {
+  font-weight: bold;
+}
+.hero__btn {
+  @include BtnStyle($BG: $clr-green, $CLR: $clr-white);
+}

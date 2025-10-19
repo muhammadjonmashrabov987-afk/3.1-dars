@@ -1,0 +1,59 @@
+.blog-title {
+    @include TextStyle($FW: 400,
+        $FS: 47px,
+        $LH: 52px,
+        $LS: 0%,
+        $Clr: $clr-navlink,
+        $MB: 33px);
+}
+
+.blog__left-part {
+    width: 555px;
+    height: 496px;
+}
+
+.blog-content-wrapper {
+    @include Display($items: center, $justify: space-between, $gap: 0px);
+    width: 1150px;
+    height: 551px;
+}
+
+.blog__left-part--title {
+    @include TextStyle($FW: 400,
+        $FS: 30px,
+        $LH: 35px,
+        $LS: 0%,
+        $Clr: $clr-navlink,
+        $MB: 13px);
+}
+
+.blog__left-part--text {
+    @include TextStyle($FW: 400,
+        $FS: 15px,
+        $LH: 20px,
+        $LS: 0%,
+        $Clr: $clr-navlink,
+        $MB: 13px);
+}
+
+.blog__right-part {
+    @include Display($items: center, $justify: start, $gap: 15px);
+    width: 555px;
+    height: 490px;
+
+}
+
+.blog__right-part--list {
+    @include Display($items: center, $justify: start, $gap: 15px);
+margin-bottom: 20.3px;
+
+}
+.blog__bottom{
+    @include Display($items: center, $justify: start, $gap: 0px);
+    @include TextStyle($FW: 400,
+        $FS: 16px,
+        $LH: 20px,
+        $LS: 0%,
+        $Clr: $clr-navlink,
+        $MB: 100px);
+}

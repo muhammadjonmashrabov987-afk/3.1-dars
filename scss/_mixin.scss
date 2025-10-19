@@ -1,0 +1,39 @@
+@mixin Display($items, $justify, $gap) {
+  display: flex;
+  align-items: $items;
+  justify-content: $justify;
+  gap: $gap;
+}
+
+@mixin TextStyle($FW, $FS, $LH, $LS, $Clr, $MB) {
+  font-weight: $FW;
+  font-size: $FS;
+  line-height: $LH;
+  letter-spacing: $LS;
+  color: $Clr;
+  margin-bottom: $MB;
+  transition: all 0.4s;
+}
+
+@mixin BtnStyle($BG, $CLR) {
+  padding: 15px;
+  background-color: $BG;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  @include TextStyle(
+    $FW: 400,
+    $FS: 15px,
+    $LH: 20px,
+    $LS: 0%,
+    $Clr: $CLR,
+    $MB: 0px
+  );
+  border: 1px solid transparent;
+
+  &:hover {
+    background-color: transparent;
+    color: $clr-text;
+    border-color: $clr-text;
+  }
+}

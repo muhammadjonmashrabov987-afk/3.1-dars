@@ -1,0 +1,25 @@
+.setting-section {
+    margin-bottom: 100px;
+}
+.setting-content-wrapper {
+    background-image: url('/image/setting-bg.svg');
+    background-repeat: no-repeat;
+    padding: 30px 35px;
+  @include Display($items: center, $justify: space-between, $gap: 0px);
+}
+.setting__left-part {
+  @include Display($items: center, $justify: start, $gap: 12px); 
+  &--title{
+      @include TextStyle(
+    $FW: 400,
+    $FS: 28px,
+    $LH: 32px,
+    $LS: 0%,
+    $Clr: $clr-navlink,
+    $MB: 0px)
+  }
+}
+.hero__btn {
+  @include BtnStyle($BG: $clr-green, $CLR: $clr-white);
+    border-color: $clr-green;
+}
